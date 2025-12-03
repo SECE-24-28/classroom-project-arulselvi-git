@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login + Home Page</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            background: #f3f6fa;
+        }
+
+        
+        #login-page {
+            height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            background: #eef2f7;
+        }
+
+        .login-box {
+            background: white;
+            padding: 25px;
+            width: 350px;
+            border-radius: 12px;
+            box-shadow: 0 0 15px rgba(0,0,0,0.1);
+        }
+
+        .login-box h2 {
+            text-align: center;
+            margin-bottom: 20px;
+        }
+
+        input {
+            width: 100%;
+            padding: 10px;
+            margin: 10px 0;
+            border: 1px solid #ccc;
+            border-radius: 6px;
+        }
+
+        button {
+            width: 100%;
+            padding: 10px;
+            background: #28a745;
+            color: white;
+            border: none;
+            border-radius: 6px;
+            cursor: pointer;
+            font-size: 16px;
+            font-weight: bold;
+        }
+
+        button:hover {
+            background: #1e7e34;
+        }
+
+
+        #home-page {
+            display: none;
+        }
+
+        header {
+            background: linear-gradient(135deg, #1d8cf8, #3358f4);
+            padding: 25px;
+            color: white;
+            text-align: center;
+            font-size: 26px;
+            font-weight: bold;
+            letter-spacing: 1px;
+        }
+
+        .home-container {
+            padding: 40px;
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+            flex-wrap: wrap;
+        }
+
+        .card {
+            width: 280px;
+            background: white;
+            padding: 20px;
+            border-radius: 12px;
+            box-shadow: 0 0 12px rgba(0,0,0,0.1);
+            text-align: center;
+            transition: 0.3s;
+        }
+
+        .card:hover {
+            transform: scale(1.05);
+            box-shadow: 0 0 20px rgba(0,0,0,0.2);
+        }
+
+        .card h3 {
+            margin-bottom: 10px;
+        }
+
+        footer {
+            background: #111;
+            color: white;
+            text-align: center;
+            padding: 20px;
+            margin-top: 50px;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- LOGIN PAGE -->
+    <div id="login-page">
+        <div class="login-box">
+            <h2>Login</h2>
+            <input type="text" id="user" placeholder="Username" required>
+            <input type="email" id="gmail" placeholder="Gmail" required>
+            <input type="password" id="pass" placeholder="Password" required>
+            <button onclick="goHome()">Login</button>
+        </div>
+    </div>
+
+    <!-- NEW HOME PAGE -->
+    <div id="home-page">
+
+        <header>Welcome to Your Dashboard</header>
+
+        <div class="home-container">
+            <div class="card">
+                <h3>Profile</h3>
+                <p>View and edit your profile details.</p>
+            </div>
+
+            <div class="card">
+                <h3>Settings</h3>
+                <p>Customize your application settings.</p>
+            </div>
+
+            <div class="card">
+                <h3>Notifications</h3>
+                <p>Read recent alerts and messages.</p>
+            </div>
+        </div>
+
+        <footer>
+            My App 
+        </footer>
+    </div>
+
+    <script>
+        function goHome() {
+            document.getElementById("login-page").style.display = "none";
+            document.getElementById("home-page").style.display = "block";
+        }
+    </script>
+
+</body>
+</html>

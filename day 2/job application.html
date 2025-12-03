@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Job Application Form</title>
+</head>
+<body>
+  <h2>Job Application Form</h2>
+  <form action="/apply" method="post">
+    <!-- Personal Information -->
+    <label for="fullname">Full Name:</label><br>
+    <input type="text" id="fullname" name="fullname" required><br><br>  
+    <label for="dob">Date of Birth:</label><br>
+    <input type="date" id="dob" name="dob" required><br><br>    
+    <label for="email">Email Address:</label><br>
+    <input type="email" id="email" name="email" required><br><br>   
+    <label for="phone">Phone Number:</label><br>
+    <input type="tel" id="phone" name="phone" required><br><br>  
+    <!-- Gender -->
+    <label>Gender:</label><br>
+    <select id="gender" name="gender" required>
+      <option value="">--Select--</option>
+      <option value="Male">Male</option>
+      <option value="Female">Female</option>
+      <option value="Other">Other</option>
+    </select><br><br>
+    <!-- Position -->
+    <label for="position">Position Applied For:</label><br>
+    <select id="position" name="position" required>
+      <option value="">--Select--</option>
+      <option value="software_engineer">Software Engineer</option>
+      <option value="data_analyst">Data Analyst</option>
+      <option value="project_manager">Project Manager</option>
+    </select><br><br>
+    <!-- Skills -->
+    <label for="skills">Select Your Skills:</label><br>
+    <select id="skills" name="skills" multiple size="4">
+      <option value="python">Python</option>
+      <option value="java">Java</option>
+      <option value="sql">SQL</option>
+      <option value="cloud">Cloud Computing</option>
+    </select><br><br>
+    <!-- Resume Upload -->
+    <label for="resume">Upload Resume:</label><br>
+    <input type="file" id="resume" name="resume" accept=".pdf,.doc,.docx"><br><br>
+    <!-- Cover Letter -->
+    <label for="coverletter">Cover Letter:</label><br>
+    <textarea id="coverletter" name="coverletter" rows="6" cols="50"></textarea><br><br>
+    <!-- Submit -->
+    <input type="submit" value="Submit Application">
+  </form>
+</body>
+</html>
